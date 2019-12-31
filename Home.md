@@ -1,4 +1,4 @@
-Welcome to the  OPP--Ex2 project wiki of Tomer, Michael and Avi! We are students at Ariel University. Over the last few weeks we have created a project that deals with Graph algorithms.
+Welcome to the  OPP project wiki of Tomer, Michael and Avi! We are students at Ariel University. Over the last few weeks we have created a project that deals with Graph algorithms.
 
 # **Example:**
 
